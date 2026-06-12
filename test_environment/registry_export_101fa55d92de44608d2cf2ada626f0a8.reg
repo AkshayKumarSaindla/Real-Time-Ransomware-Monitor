@@ -1,0 +1,5 @@
+Windows Registry Editor Version 5.00
+[HKEY_CURRENT_USER\Software\Demo]
+"Key"=hex:01,02,03
+CryptoAPI CryptEncrypt Encrypt decrypt KEY KEYSTREAM AES RSA cryptapi
+py62woq0Ct5TQpMHeDNhD2AVsszANJr1Aoecsopk52JzbRLmuf0lucrBguw11eBbVzrZlDlwbApgBM7MgUmcXvREmG5lGj2pX5ssRc9PUBMyhsHAMe6B8UDr3s0mcOrY8JfLvvMJCQd2RXkL1NmapySC0o12Hdk9f3GSFPl4KIGKM4IKRdaS0jauazMwgxAqlmU5Dbwv

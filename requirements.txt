@@ -1,0 +1,12 @@
+tk
+watchdog
+pillow
+matplotlib
+scikit-learn
+joblib
+numpy
+pandas
+requests
+reportlab
+psutil
+
